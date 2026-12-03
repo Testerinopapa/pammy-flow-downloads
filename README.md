@@ -2,7 +2,7 @@
 
 Download **PammyFlow.exe** from [the latest release](https://github.com/Testerinopapa/pammy-flow-downloads/releases/latest) and double-click it.
 
-The installer opens Pammy Flow and adds desktop and Start menu shortcuts. It includes its runtime dependencies; no terminal, ZIP extraction, administrator permission or development tools are required.
+Follow the setup wizard (Welcome, installation progress, Finish). Leave **Open Pammy Flow** checked on the final page to launch the application. Setup adds desktop and Start menu shortcuts. It includes its runtime dependencies; no terminal, ZIP extraction, administrator permission or development tools are required.
 
 Use your existing signed-in Google Flow session in Chrome or Edge. Enter a prompt, optionally select an image, and choose Generate & Download Video. Google login and security checks remain manual.
 
